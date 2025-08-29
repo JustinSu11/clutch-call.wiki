@@ -6,7 +6,8 @@ Python comments use 3 quote marks (either double or single quote) for longer and
 It is better to over comment than to not write enough and leave the others lost on your code.
 Try to put comments:
 * at the top of files
-* before or within the first few lines of the function definitions explaining what the function does, its parameters, and what it returns (if any)
+* before or within the first few lines of the function definition explaining what the function does, its parameters, and what it returns (if any)
+* before or within the first few lines of class definitions
 * before loops
 * how more complex logic works
 * anything else you think should be explained
