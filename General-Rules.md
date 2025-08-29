@@ -1,6 +1,6 @@
 # These are the general rules to follow when coding and working for the project.
 
-# 1 Write good comments 
+# Write good comments 
 Always put a file header comment so we are aware of who made what file, and when it was last updated.
 Python comments use 3 quote marks (either double or single quote) for longer and bigger comments and hashtags (#) for small comments.
 It is better to over comment than to not write enough and leave the others lost on your code.
@@ -11,9 +11,9 @@ Try to put comments:
 * how more complex logic works
 * anything else you think should be explained
 
-# 2 Do not push to main directly
+# Do not push to main directly
 Main will only be updated based on code that works after it has been tested in develop
 
-# 3 As simple as possible
+# As simple as possible
 Always try to do something in the simplest way.
  
