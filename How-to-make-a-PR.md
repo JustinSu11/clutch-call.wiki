@@ -9,8 +9,8 @@ A PR is a pull request that says you want to merge your changes to another branc
 6. On the right side bar, add reviewers. In our case, add everyone on the team as a reviewer
 7. Add a description for your PR on what you did and INCLUDE STEPS FOR HOW OTHERS CAN TEST YOUR CHANGES. Add any other comments as needed in the description.
 8. Assign yourself on the right side bar, so we know who, or what team members, worked on the changes.
-9. Make the PR and wait for review
-10. After at least 2 people have reviewed your code and have approved your PR, then you can merge your branch to develop.
+9. Make the PR and wait for review by putting the PR in the discord so others are aware of it. If changes are requested, go ahead and discuss the changes, and if needed, go make them then commit them to the branch. After that, you can rerequest review from the team.
+10. After at least 2 people have reviewed your code and have approved your PR, then you can merge your branch to develop. Don't forget to move your ticket on the project board from in progress -> in review -> merged to develop -> finished once it gets merged to main.
 
 
 
