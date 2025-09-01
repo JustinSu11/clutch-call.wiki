@@ -4,6 +4,14 @@ A PR is a pull request that says you want to merge your changes to another branc
 1. After you have pushed your commits to whatever branch you are working on, go to the repo page.
 2. The newest updated branch will appear, usually this will be your branch. Click on `compare and pull request`
 3. If `compare and pull request` is not visible, then go to the `Pull Request` tab at the top. Then choose the branches to merge. The one on the left will be where you are merging to, this should be develop. The branch on the right should be the branch you made commits to, YOUR BRANCH.
+4. After choosing the correct branches, you can see what files were changed and what lines were changes at the bottom.
+5. Create the PR
+6. On the right side bar, add reviewers. In our case, add everyone on the team as a reviewer
+7. Add a description for your PR on what you did and INCLUDE STEPS FOR HOW OTHERS CAN TEST YOUR CHANGES. Add any other comments as needed in the description.
+8. Assign yourself on the right side bar, so we know who, or what team members, worked on the changes.
+9. Make the PR and wait for review
+10. After at least 2 people have reviewed your code and have approved your PR, then you can merge your branch to develop.
+
 
 
 #
