@@ -1,5 +1,5 @@
 # Common Errors 
-This page will list some common problems/issues/errors as how to go about resolving them.
+This page will list some common problems/issues/errors and how to go about resolving them.
 
 
 # Errors with Imports
