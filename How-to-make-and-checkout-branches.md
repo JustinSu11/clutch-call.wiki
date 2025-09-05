@@ -9,6 +9,7 @@
 
 
 # How to checkout a branch
+In a terminal, run these commands in order:
 1. `git fetch origin`
 2. `git checkout <BRANCH_NAME>`
 3. `git pull`
