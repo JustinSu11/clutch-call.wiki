@@ -10,5 +10,5 @@
 
 # How to checkout a branch
 1. `git fetch origin`
-2. `git checkout <BRANCH_NAME>
+2. `git checkout <BRANCH_NAME>`
 3. `git pull`
