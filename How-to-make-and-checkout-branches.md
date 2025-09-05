@@ -6,3 +6,9 @@
 5. Make sure the repo destination is under JustinSu11/clutch-call and the branch source is based off of develop
 6. Make sure you have "checkout locally" marked (by default this is already the case) then create the branch
 7. Git will give you the commands you need to use in a terminal in VSC to checkout that branch
+
+
+# How to checkout a branch
+1. `git fetch origin`
+2. `git checkout <BRANCH_NAME>
+3. `git pull`
