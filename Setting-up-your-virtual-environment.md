@@ -3,3 +3,5 @@ Follow the steps listed here https://github.com/users/JustinSu11/projects/4/view
 
 Open a terminal and you should hopefully see (.venv) before your current file path. 
 If you do not, then run `.venv\Scripts\activate` to activate your venv after installing it.
+
+If you have any errors trying to let VSCode install the requirements, you can use `py -m pip install -r backend\requirements.txt` to install the requirements.txt file located under the backend folder.
